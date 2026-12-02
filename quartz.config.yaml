@@ -4,14 +4,14 @@ configuration:
   pageTitleSuffix: ""
   enableSPA: true
   enablePopovers: true
-  locale: en-US
+  locale: zh-CN
   baseUrl: blog.yunjumin.de
   ignorePatterns:
     - private
     - templates
     - .obsidian
   theme:
-    fontOrigin: googleFonts
+    fontOrigin: local
     cdnCaching: true
     typography:
       header: Noto Serif SC
@@ -108,6 +108,8 @@ plugins:
     order: 92
   - source: "@quartz-community/quartz-fonts"
     enabled: true
+    options:
+      fontOrigin: local
   - source: "@quartz-themes/core"
     enabled: true
     options:
