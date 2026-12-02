@@ -2,7 +2,7 @@
 title: "身份证10分钟搞定欧洲IBAN ：0门槛，0佣金，0换汇费，0提款费，它的背景以及不擅长，全程带你拆开看。"
 
 ---
-![图像](https://pbs.twimg.com/media/HRlE5GfakAABNr2?format=jpg&name=large)
+![图像](twimg-HRlE5GfakAABNr2.jpg)
 
 > **本文非Neverless官方内容。**
 
@@ -143,19 +143,19 @@ Neverless 由**三位前 Revolut 高管**于 2022 年创立，三人在 Revolut 
 1. **先点邀请链接再注册**[https://neverless.com/referral?code=jaylen](https://neverless.com/referral?code=jaylen)（顺序不能反，事后补点通常无效）
 2. 网页填邮箱 → 收验证码 → 下载 App
 
-![图像](https://pbs.twimg.com/media/HRTPmL1a8AEHDn8?format=jpg&name=large)
+![图像](twimg-HRTPmL1a8AEHDn8.jpg)
 
 3\. App 内操作：邮箱验证后 → 居住国（选中国）→ 家庭地址（国内地址中文即可）→ 用户名（4–15 字符，即你的账户 ID）→ 手机号（+86）→ 短信验证码
 
-![图像](https://pbs.twimg.com/media/HRlOaOOa8AAT0mI?format=jpg&name=large)
+![图像](twimg-HRlOaOOa8AAT0mI.jpg)
 
 4\. KYC：签发国选中国 → 证件三选一 → 拍证件（身份证正反两面）→ 人脸识别
 
-![图像](https://pbs.twimg.com/media/HRlOevTboAAiE9I?format=jpg&name=large)
+![图像](twimg-HRlOevTboAAiE9I.jpg)
 
 出现这个卓越账户界面则开户成功。
 
-![图像](https://pbs.twimg.com/media/HRlOigIagAAW5t6?format=jpg&name=large)
+![图像](twimg-HRlOigIagAAW5t6.jpg)
 
 **实测 KYC 耗时：10 分钟不到**
 
@@ -177,7 +177,7 @@ Neverless 由**三位前 Revolut 高管**于 2022 年创立，三人在 Revolut 
 
 > **我们从卓越账户界面的“存款”按钮点进去，就能看到一个写着我们名字的IBAN账户信息了。**
 
-![图像](https://pbs.twimg.com/media/HRlOnD4aUAAQLZ0?format=png&name=large)
+![图像](twimg-HRlOnD4aUAAQLZ0.png)
 
 先说清楚它在防什么。
 
@@ -233,7 +233,7 @@ USD ↔ EUR 也能直接互换，同样零平台费。**这意味着你出金前
 
 > 稳定币在这套设计里被当成一种普通计价货币，而不是一个需要先"处理掉"的东西。这是前 Revolut 那批人的产品手感。
 
-![图像](https://pbs.twimg.com/media/HRlk0Q3bAAAYRPG?format=jpg&name=large)
+![图像](twimg-HRlk0Q3bAAAYRPG.jpg)
 
 **⚠️** **这一块有重要边界，见第三章·边界 2。**
 
@@ -320,7 +320,7 @@ USD ↔ EUR 也能直接互换，同样零平台费。**这意味着你出金前
 
 **📎** **附带产品：Boosted Bitcoin Plan**
 
-平台还提供资金放大定投比特币的规模，每投入 $1 最多可获 $4 融资（合计最高 5 倍），自动执行、无信用审查、随时可还。
+平台还提供资金放大定投比特币的规模，每投入 \$1 最多可获 \$4 融资（合计最高 5 倍），自动执行、无信用审查、随时可还。
 
 **但要清醒：**官网图表下方明确标注那条"跑赢普通定投"的曲线是**回测数据**，假设条件是 **10% 借款年化和 0.10% 交易费**，并写明**模拟表现不代表未来结果**。
 
@@ -427,7 +427,7 @@ Neverless 拿的是**投资牌照和加密资产牌照，不是银行牌照**。
 
 **④ 保存了地址，不等于保存了链。** 有用户反馈：**即使地址存进了通讯录，每次发送时系统仍会要求重新选择网络**。"我上次存好了"这种心理预期，恰恰是选错链的高发场景。**把"每笔都重新核对链"变成肌肉记忆。**
 
-**⑤ 通过美元银行账户 SWIFT 入金的真实成本不止 $30。** 那 $30 是平台收的，**中间行和收款行还可能各扣一道**。小额绝对不要走这条。
+**⑤ 通过美元银行账户 SWIFT 入金的真实成本不止 \$30。** 那 \$30 是平台收的，**中间行和收款行还可能各扣一道**。小额绝对不要走这条。
 
 **⑥ 你的注册邮箱是提款的命门。** 每次发起提款都要邮件二次确认。如果那个邮箱你已经不常登录了，**现在就去处理**——别等到急着出金的时候才发现登不进去。
 
@@ -438,9 +438,9 @@ Neverless 拿的是**投资牌照和加密资产牌照，不是银行牌照**。
 | 通道 | 适合谁 | 到账 | 平台费 |
 | --- | --- | --- | --- |
 | 区块链转账 | 大陆用户主推 | 分钟级 | 0 |
-| Apple Pay / Google Pay | 有海外/港卡，首笔小额测试 | 即时 | 前 3 笔累计 $1k 内免费，之后 2.49% |
+| Apple Pay / Google Pay | 有海外/港卡，首笔小额测试 | 即时 | 前 3 笔累计 \$1k 内免费，之后 2.49% |
 | SEPA 欧元转账 | 已有 Wise / N26 / Fiat24 | 即时或 1 工作日 | 0 |
-| 美元 SWIFT | 只适合大额 | 1–5 工作日 | $30 + 中转行费 |
+| 美元 SWIFT | 只适合大额 | 1–5 工作日 | \$30 + 中转行费 |
 
 **链上入金七步：**
 
@@ -451,7 +451,7 @@ Neverless 拿的是**投资牌照和加密资产牌照，不是银行牌照**。
 
 > **币种、网络、地址三项必须完全一致。第一次只转 10–20 USDT 跑通，再考虑金额。**
 
-![图像](https://pbs.twimg.com/media/HRli6c3bUAARFP7?format=jpg&name=large)
+![图像](twimg-HRli6c3bUAARFP7.jpg)
 
 ## 5.2 出金：SEPA 九步
 
@@ -469,7 +469,7 @@ Neverless 拿的是**投资牌照和加密资产牌照，不是银行牌照**。
 
 **我的实测：**发出30EUR到我的wise欧元账户，实收30EUR，耗时1**分钟**。
 
-![图像](https://pbs.twimg.com/media/HRli-gcbMAAAMZh?format=jpg&name=large)
+![图像](twimg-HRli-gcbMAAAMZh.jpg)
 
 **⚠️** **关于目标账户的现实提醒：**不同收款平台对来自加密相关平台的资金，审核规则不同，而且**会变**。今年 6–8 月间就有通道出现过反复。
 
@@ -503,18 +503,18 @@ USDC / USDT / BTC / ETH 直接提到交易所或自托管钱包，**只收 Gas**
 
 | 项目 | 费用 |
 | --- | --- |
-| 流动性差的加密货币 | 2.49%（最低 $1） |
+| 流动性差的加密货币 | 2.49%（最低 \$1） |
 | Apple / Google Pay 超出免费额度部分 | 2.49% |
-| 美元 SWIFT 入金 | $30 |
+| 美元 SWIFT 入金 | \$30 |
 | 借贷利息 | EUR 12.49% / USD·USDT 15.77% APR |
 
 ## 第三方收的（任何渠道都躲不掉）
 
 | 项目 | 费用 |
 | --- | --- |
-| FINRA | 每股 $0.000195（每笔最低 $0.01） |
-| SEC | 成交额 0.00206%（最低 $0.01） |
-| ADR 存托费 | 每 ADR $0.01–0.1 |
+| FINRA | 每股 \$0.000195（每笔最低 \$0.01） |
+| SEC | 成交额 0.00206%（最低 \$0.01） |
+| ADR 存托费 | 每 ADR \$0.01–0.1 |
 | 美股股息预扣税 | 30% |
 | 链上 Gas | 网络收取 |
 | SWIFT 中转行费 | 中间行/收款行各自收取 |

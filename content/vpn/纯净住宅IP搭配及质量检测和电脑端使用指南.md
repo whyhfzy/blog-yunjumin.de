@@ -14,7 +14,7 @@ tags:
 
 用浏览器打开官方网站[http://1.toptizi.net/ispip](https://www.webshare.io/?referral_code=vt4jfyi3ag3b) 如果我们有谷歌账号，就可以直接点击Start with Google进行注册。没有也可以点击右上角Sign up进去用别的邮箱注册。
 
-![图像](https://pbs.twimg.com/media/HDW_seCaQAAz5Yg?format=png&name=large)
+![图像](twimg-HDW_seCaQAAz5Yg.png)
 
 注册后会显示正在生成代理列表。这表示只要你在平台注册了账号即刻免费赠送你10条随机代理IP，总流量为1G。（但我**不建议你使用这10条免费送的IP，因为是随机的，质量并不高，流量也少得可怜，还有可能将你的电脑环境污染**）！
 
@@ -26,7 +26,7 @@ tags:
 
 我们点击Dashboard左侧边栏的“静态住宅”Static Residential，点击其子项Proxy List。
 
-![图像](https://pbs.twimg.com/media/HDXAR1faMAE0Syz?format=png&name=large)
+![图像](twimg-HDXAR1faMAE0Syz.png)
 
 选择右侧的**Buy Now！**
 
@@ -41,7 +41,7 @@ tags:
 
 **Dedicated**“专有代理”——完全你自己独享，效果最好。如果你的账号很重要，你想更安全，那就选这个！
 
-![图像](https://pbs.twimg.com/media/HDXAeM6aMAE2PLl?format=jpg&name=large)
+![图像](twimg-HDXAeM6aMAE2PLl.jpg)
 
 正常我们普通需求的就选第二个Private（私有代理）就差不多够用了！选中后后面的绿色对勾会被点亮。
 
@@ -51,11 +51,11 @@ tags:
 
 **说明：对于做账号矩阵的，建议一个账号单独配置一个代理IP。不同的平台，不同的账号IP都要隔离开来。所以需要的代理IP数量取决于你想要运营的的账号数量！**
 
-![图像](https://pbs.twimg.com/media/HDXAj0fb0AA-4Or?format=png&name=large)
+![图像](twimg-HDXAj0fb0AA-4Or.png)
 
 - 选择带宽，可以理解为流量。这里根据你自己的用量需求来选，需求量大比如要查看或者上传一些给高清视频的就选多的，如果只是浏览网页，刷刷推特之类的，选最少的250G也就够了。
 
-![图像](https://pbs.twimg.com/media/HDXAu9haMAEkF5p?format=png&name=large)
+![图像](twimg-HDXAu9haMAEkF5p.png)
 
 ## 02选择代理位置，也就是你要哪个国家的代理IP。
 
@@ -69,11 +69,11 @@ tags:
 
 **Asia亚洲：**只有日本IP。前不久已经加入了新加坡IP了。
 
-![图像](https://pbs.twimg.com/media/HDXBLxJaMAMppbx?format=png&name=large)
+![图像](twimg-HDXBLxJaMAMppbx.png)
 
 下图示例为选择了1个US美国的IP。
 
-![图像](https://pbs.twimg.com/media/HDXBT-7aMAQwDDV?format=png&name=large)
+![图像](twimg-HDXBT-7aMAQwDDV.png)
 
 **说明：**这里面的不同的国家的IP是可以组合选择的。比如你可以选择2个美国IP，2个德国IP，2个澳大利亚IP,1个日本IP。但你的总IP数量就变成7个而不是之前保存的5个了，这就需要回去在设置数量的位置进行调整重选了！
 
@@ -83,7 +83,7 @@ tags:
 
 **Manual Replacements（手动更换代理IP）：**我们对当前IP不满意时，自己手动去更换代理IP。手动更换次数不一样价格不一样，正常我们选择50次足够你换到满意的代理IP了。
 
-![图像](https://pbs.twimg.com/media/HDXBgwAbQAAC5BK?format=jpg&name=large)
+![图像](twimg-HDXBgwAbQAAC5BK.jpg)
 
 ## 04附加功能选择
 
@@ -97,7 +97,7 @@ tags:
 如果点击紫色“年付”按钮，会有30%折扣，还是很划算的。
 
 
-![图像](https://pbs.twimg.com/media/HDXBzaEbcAAcmAz?format=png&name=large)
+![图像](twimg-HDXBzaEbcAAcmAz.png)
 
 接下来会弹出支付方式页面，需要输入信用卡信息来绑定支付。
 
@@ -106,11 +106,11 @@ tags:
 
 支付成功后点击左侧边导航栏的Proxy List，发现状态变为了绿色的ACTIVE了。
 
-![图像](https://pbs.twimg.com/media/HDXCFfla4AAtK3B?format=png&name=large)
+![图像](twimg-HDXCFfla4AAtK3B.png)
 
 右侧就会显示我们购买的住宅代理IP的详细信息了！最重要的就是我红箭头标注的几个信息，我们把这几个信息导入手机或电脑等设备中就可以使用我的住宅IP畅游互联网了！
 
-![图像](https://pbs.twimg.com/media/HDXCLNkbAAAu_yk?format=jpg&name=large)
+![图像](twimg-HDXCLNkbAAAu_yk.jpg)
 
 ## 06检测IP质量并更换筛选IP
 
@@ -120,26 +120,26 @@ tags:
 
 **第一个**：[https://ping0.cc](https://ping0.cc/) 最直观的纯净度检查网站。**评判标准**：记住这几点：带“家庭宽带”“原生IP”“极度纯净”这些词的就越好，颜色一片绿就越好，风控和共享人数数值越小就越好！**Shared**“共享代理”——超过2人共用甚至可能更多人一起在用，效果肯定较之其他两种最差。
 
-![图像](https://pbs.twimg.com/media/HDfjI8XbkAAgxgu?format=jpg&name=large)
+![图像](twimg-HDfjI8XbkAAgxgu.jpg)
 
 **第二个**：[https://www.ip2location.com/](https://www.ip2location.com/) **评判标准**：欺诈值（Fraud Score）越低越好；Is Proxy为No最好；AS Usage Type/Usage Type相同且都带有“ISP”字样最好。
 
-![图像](https://pbs.twimg.com/media/HDfjSyPbwAAIKUq?format=jpg&name=large)
+![图像](twimg-HDfjSyPbwAAIKUq.jpg)
 
 检测网站很多，但用这两个网站基本就可以判定这个IP的好坏了！我输入我第一次获得的69.30.72.176这个IP去检测！
 第一张，一看到耀眼红直接劝退，再看具体数据，好几个数据中心(DCH)Data Center也就是机房IP。所以这个IP质量判定为很垃圾，不用犹豫，直接换一个再测。
 
 **更换IP的位置**在Proxy list里面，如下图最右边箭头所指的三点位置点进去，然后点击“Replace Proxy”：
 
-![图像](https://pbs.twimg.com/media/HDfjujRbkAAdP44?format=jpg&name=large)
+![图像](twimg-HDfjujRbkAAdP44.jpg)
 
 可以随机更换一个，也可根据国家或IP段来更换新IP，我需要用美国的，就根据国家，选一个美国的IP，得到一个新IP：78.31.204.14 。我们再对新IP进行检测，但结果还是不好，我就不截图了，继续换……
 
 直到我换到第四个，得到了这个IP:163.123.201.18， 检测到结果还不错。
 
-![图像](https://pbs.twimg.com/media/HDflxdcawAQFcXr?format=png&name=large)
+![图像](twimg-HDflxdcawAQFcXr.png)
 
-![图像](https://pbs.twimg.com/media/HDfl1HqaQAAP3uQ?format=jpg&name=large)
+![图像](twimg-HDfl1HqaQAAP3uQ.jpg)
 
 那就果断选它了。当然如果还不满意，还有46次机会，也可以继续选……（但要切记小学课本“猴子掰玉米的故事”）
 
@@ -173,7 +173,7 @@ tags:
 
 我用的这个指纹浏览器，还提供云手机服务。但普通人用它的免费账户就够用了：可以无限量的创建浏览器环境数，简单说就是账号数，比如5个推特账号，10个facebook账号，20个tiktok账号，2个chatgpt账号，2个claude账号或其他任意平台的账号等，有多少你都可以放到这个指纹浏览器里来运营。
 
-![图像](https://pbs.twimg.com/media/HDfn2VGbUAAOnXj?format=png&name=large)
+![图像](twimg-HDfn2VGbUAAOnXj.png)
 
 不过免费账户的缺点是一天打开环境的次数不能超过20次。如果超过就需要用它的付费套餐了！而我的应对策略是，打开环境后尽量少关闭，一直开着或者忙的时候最小化一下，这样就只算是打开1次。
 
@@ -181,11 +181,11 @@ tags:
 
 点击“新建环境”
 
-![图像](https://pbs.twimg.com/media/HDfoJVZbUAAIbCw?format=png&name=large)
+![图像](twimg-HDfoJVZbUAAIbCw.png)
 
 下一步，“基础设置”里的环境名称可自定义，便于你自己记忆与管理即可，其他按默认即可
 
-![图像](https://pbs.twimg.com/media/HDfoPFmaMAAbdFk?format=png&name=large)
+![图像](twimg-HDfoPFmaMAAbdFk.png)
 
 然后下滑到下一项“代理信息”部分，按下图填写购买得到的住宅IP的几项信息：其中
 
@@ -199,27 +199,27 @@ tags:
 
 代理密码：填Password下面对应的字符串
 
-![图像](https://pbs.twimg.com/media/HDfoWP7aAAE6IYi?format=jpg&name=large)
+![图像](twimg-HDfoWP7aAAE6IYi.jpg)
 
 住宅IP这些信息填完后，其他不用填，往下拉可以看到一个“检查代理”，点击出现一行绿色的“连接测试成功”等字，就说明住宅IP导入成功了！
 
-![图像](https://pbs.twimg.com/media/HDfobwAbgAA8kHJ?format=png&name=large)
+![图像](twimg-HDfobwAbgAA8kHJ.png)
 
 填完后先别点完成。我们直接点击下一项“账号信息”最右侧的下拉箭头去搜索平台，比如Facebook或者Gmail等， 部分平台没有提前录入的我们就需要自己自定义区手动录入一遍，比如我用到的领英和Claude是系统没有预录入的，就需要自己录入。我们填入claude名称和它的官网，点击确定，保存自定义添加的平台，然后输入我们Claude的账号密码。
 
-![图像](https://pbs.twimg.com/media/HDfpDNraoAA3UA5?format=png&name=large)
+![图像](twimg-HDfpDNraoAA3UA5.png)
 
 这是我录入的我自己的一些平台的账号。我们选刚刚录入的Claude，点右侧的“打开”。
 
-![图像](https://pbs.twimg.com/media/HDfq5qTaIAEX121?format=jpg&name=large)
+![图像](twimg-HDfq5qTaIAEX121.jpg)
 
 马上跳出这个环境单独的浏览器界面，就可以看到很醒目的我们买到的住宅IP地址。下面显示一些常用的平台都是能使用的。我们再点击右侧“打开”。
 
-![图像](https://pbs.twimg.com/media/HDfrAapbMAE7kpm?format=jpg&name=large)
+![图像](twimg-HDfrAapbMAE7kpm.jpg)
 
 下面就成功打开了claude账号，这样就可以丝滑的使用claude啦！
 
-![图像](https://pbs.twimg.com/media/HDfrGAsbAAA_7U1?format=jpg&name=large)
+![图像](twimg-HDfrGAsbAAA_7U1.jpg)
 
 其他平台账号同样的步骤录入和设置即可！
 

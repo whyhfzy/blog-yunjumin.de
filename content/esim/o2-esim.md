@@ -9,7 +9,7 @@ description: "德国沃达丰0元eSIM卡可谓神卡一张，中国护照免费�
 tags:
   - "clippings"
 ---
-![图像](https://pbs.twimg.com/media/HFwayAbWwAAvq8n?format=jpg&name=large)
+![图像](twimg-HFwayAbWwAAvq8n.jpg)
 
 德国沃达丰0元eSIM卡可谓神卡一张，中国护照免费办理，一个季度充值0.01欧元保号即可。但这张卡因为初期门槛较低，有一些被滥用的现象，现在注册门槛变高了，基本都要与客服在他们工作时间视频对话来完成KYC实名认证，并且成功率也变低了！
 
@@ -35,11 +35,11 @@ tags:
 
 选择：eSIM，选择0元套餐，点击：Zum Warenkorb（加入购物车）
 
-![图像](https://pbs.twimg.com/media/HFwXgQZWQAAzpyp?format=png&name=large)
+![图像](twimg-HFwXgQZWQAAzpyp.png)
 
 点击：Zur kasse（去结账）
 
-![图像](https://pbs.twimg.com/media/HFwXldzXwAAWkGP?format=png&name=large)
+![图像](twimg-HFwXldzXwAAWkGP.png)
 
 输入邮箱地址，后面用于登录O2。这里我第二次选择用我之前注册的德国邮箱来注册，当然谷歌邮箱这些也没问题。
 
@@ -47,55 +47,55 @@ tags:
 > 
 > 【保姆级教程】搞定最严德国风控邮箱：http://GMX.de 注册指南 (1/6)想做跨境电商、注册德区服务，GMX 邮箱是一个很重要的身份凭证。但它的风控极严，注册成功率却极低！ 但注册这个邮箱并不是玄学，只是你的环境伪装不到位！ 按照这套“全德环境”配置方案，手把手教你拿下 GMX！
 
-![图像](https://pbs.twimg.com/media/HFwXx1nWkAA18Rz?format=png&name=large)
+![图像](twimg-HFwXx1nWkAA18Rz.png)
 
 输入的名和姓的拼音，出生的填入顺序是日月年，再去谷歌地图找一个真实的地址填入
 
-![图像](https://pbs.twimg.com/media/HFwX3hYXUAAa3Yd?format=png&name=large)
+![图像](twimg-HFwX3hYXUAAa3Yd.png)
 
 设置密码：
 
-![图像](https://pbs.twimg.com/media/HFwX_6vW0AAxU7p?format=png&name=large)
+![图像](twimg-HFwX_6vW0AAxU7p.png)
 
 然后输入邮箱中获取到的验证码。
 
 下一步，充值方式不用选，直接点继续：
 
-![图像](https://pbs.twimg.com/media/HFwYHGfbYAAOydw?format=png&name=large)
+![图像](twimg-HFwYHGfbYAAOydw.png)
 
 接下来核对个人信息资料，后面两个复选框可不选：
 
-![图像](https://pbs.twimg.com/media/HFwYMzRXIAAJmq2?format=png&name=large)
+![图像](twimg-HFwYMzRXIAAJmq2.png)
 
 合同可下载，但基本不用看，点击 付费订购：
 
-![图像](https://pbs.twimg.com/media/HFwYSfhXAAASSxI?format=png&name=large)
+![图像](twimg-HFwYSfhXAAASSxI.png)
 
 然后点 Identitätspriifung per Online-ldent（通过在线身份验证）：
 
-![图像](https://pbs.twimg.com/media/HFwYYErXoAIx321?format=png&name=large)
+![图像](twimg-HFwYYErXoAIx321.png)
 
 会跳出需要用手机第三方app拍照验证的界面：（注意，该界面最好别关闭，或者截图保存）
 
-![图像](https://pbs.twimg.com/media/HFwYdbVXYAEZjOL?format=png&name=large)
+![图像](twimg-HFwYdbVXYAEZjOL.png)
 
 我们用手机扫码即可下载该app（app名叫identity online，是一个橘黄色ID.的图标），打开该app再回来扫这个二维码即可。也可手动输入该界面二维码下方的身份验证码来识别。识别到了你的编号之后就开始准备拍摄护照了！
 
 我第二次注册时也拍了大概两分钟才弄好：先拍护照页，对焦好了保持固定姿势等它识别并分析文件。然后还要你在镜头前轻微晃动护照，它还要对护照页的彩色反光也就是光学防伪特征进行检测分析（这一步不同的人可能不一样，有的人是手机NFC扫描护照）。OK后就是自拍人像照，这一步很容易就OK了！
 
-![图像](https://pbs.twimg.com/media/HFwYi5LW0AAXcIc?format=jpg&name=large)
+![图像](twimg-HFwYi5LW0AAXcIc.jpg)
 
-![图像](https://pbs.twimg.com/media/HFwYl6QWcAAZ2vl?format=jpg&name=large)
+![图像](twimg-HFwYl6QWcAAZ2vl.jpg)
 
 资料上传后有一个两三分钟的等待时间！
 
 通过后跳转到这样一个界面：
 
-![图像](https://pbs.twimg.com/media/HFwYrN3bsAACnje?format=jpg&name=large)
+![图像](twimg-HFwYrN3bsAACnje.jpg)
 
 邮件几乎同时也到了，让我们去登录激活，如果不激活，21天后也会自动激活。
 
-![图像](https://pbs.twimg.com/media/HFwYwqSaQAAgqAd?format=jpg&name=large)
+![图像](twimg-HFwYwqSaQAAgqAd.jpg)
 
 我们打开登录网址
 
@@ -103,25 +103,25 @@ tags:
 
 输入我们的邮箱和密码。
 
-![图像](https://pbs.twimg.com/media/HFwY2hAboAANirz?format=png&name=large)
+![图像](twimg-HFwY2hAboAANirz.png)
 
-![图像](https://pbs.twimg.com/media/HFwY5mJXIAAO24d?format=png&name=large)
+![图像](twimg-HFwY5mJXIAAO24d.png)
 
 接下来点击“立即激活你的SIM卡”就会跳出eSIM二维码。
 
-![图像](https://pbs.twimg.com/media/HFwY_ooW4AA6HXM?format=png&name=large)
+![图像](twimg-HFwY_ooW4AA6HXM.png)
 
 我用支持eSIM的美版苹果打开蜂窝网络添加eSIM，扫码后2分钟直接就添加成功了！如果你没有原生eSIM手机，可以试试买一张这种[第三方卡](https://www.9esim.com/?coupon=woqu2)的方式来写入。
 
-![图像](https://pbs.twimg.com/media/HFwZG3maoAAdipM?format=png&name=large)
+![图像](twimg-HFwZG3maoAAdipM.png)
 
 激活后短信马上就收到了！并且有几次快速弹窗显示有语音信箱！建议将语音信箱改成无条件呼转！因图片数量篇幅有限，我在后面会出一期O2后台管理和O2 APP的教程补充！
 
-![图像](https://pbs.twimg.com/media/HFwZN6kWEAAAagt?format=jpg&name=large)
+![图像](twimg-HFwZN6kWEAAAagt.jpg)
 
 接下来我们再从设置-蜂窝网络里点进这个O2的号码，去开启WiFi calling，这样我们同德国号码接打电话或发送短信就和我们肉身在德国一个资费了：（但记得千万别开数据漫游）
 
-![图像](https://pbs.twimg.com/media/HFwZTDSW8AEIFUx?format=jpg&name=large)
+![图像](twimg-HFwZTDSW8AEIFUx.jpg)
 
 ## 然后我们说说这张卡充值保号的问题
 
@@ -139,23 +139,23 @@ tags:
 
 就会马上收到短信回复，我翻译了下，短信会包含你充值的参考编号和充值IBAN（参考编号每个人都不一样，其实就是你的手机号，但要满足它的格式要求）
 
-![图像](https://pbs.twimg.com/media/HFwZZXjXAAAe214?format=png&name=large)
+![图像](twimg-HFwZZXjXAAAe214.png)
 
 我们打开N26，点击Scheduled（定期充值）：
 
-![图像](https://pbs.twimg.com/media/HFwZePuWIAAXJMB?format=png&name=large)
+![图像](twimg-HFwZePuWIAAXJMB.png)
 
 点右上角加号，填写短信里的IBAN号码和信息，没有Name的话就按下图手动输入Telefonica Germany，出现下面这个提示就没什么问题了：
 
-![图像](https://pbs.twimg.com/media/HFwZjP6bQAEoDMQ?format=png&name=large)
+![图像](twimg-HFwZjP6bQAEoDMQ.png)
 
 输入金额0.01，频率里没有半年的选项，我们就选Quarterly（季度）：
 
-![图像](https://pbs.twimg.com/media/HFwZoaQXsAATdTp?format=jpg&name=large)
+![图像](twimg-HFwZoaQXsAATdTp.jpg)
 
 输入短信里的参考编号（注意参考编号格式，带数字0和横杠，建议从短信里复制过去）
 
-![图像](https://pbs.twimg.com/media/HFwZtxiW0AAiy9C?format=png&name=large)
+![图像](twimg-HFwZtxiW0AAiy9C.png)
 
 至此我们就成功拿下了这张德国超牛的O2的eSIM电话卡了，并且也搞定了它的充值保号问题！
 

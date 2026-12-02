@@ -7,15 +7,15 @@ created: 2026-09-28
 description: 📌 一篇讲透「出口 IP」的实操长文：为什么同一个模型别人满血你半残、为什么账号莫名其妙被风控、以及怎么用 3 分钟把这个变量彻底锁死。文章较长，建议先收藏。先放点图片让你们羡慕羡慕：再来看看你有没有中过下面任意一条：同样的模型、同样的提示词，别人的回答又长又深，你的又短又敷衍...
 tags:
 ---
-![图像](https://pbs.twimg.com/media/HSI5w_DbIAEVFGX?format=jpg&name=large)
+![图像](twimg-HSI5w_DbIAEVFGX.jpg)
 
 > 📌 一篇讲透「出口 IP」的实操长文：为什么同一个模型别人满血你半残、为什么账号莫名其妙被风控、以及怎么用 3 分钟把这个变量彻底锁死。文章较长，建议先收藏。
 
 先放点图片让你们羡慕羡慕：
 
-![图像](https://pbs.twimg.com/media/HSQdn5ZbQAAN2Xv?format=png&name=large)
+![图像](twimg-HSQdn5ZbQAAN2Xv.png)
 
-![图像](https://pbs.twimg.com/media/HSQdumOacAAYbyS?format=png&name=large)
+![图像](twimg-HSQdumOacAAYbyS.png)
 
 **再来看看你有没有中过下面任意一条：**
 
@@ -147,7 +147,7 @@ tags:
 
 **⑥ 客服是真能解决问题的** 应该是 AI 客服，反应快、随时在线，答的基本不是套话。问它网络方面的问题，它能给你讲明白原理——某种程度上算半个老师。
 
-![图像](https://pbs.twimg.com/media/HSQnqQvbIAAih1B?format=png&name=large)
+![图像](twimg-HSQnqQvbIAAih1B.png)
 
 **⑦ 售后是我见过最人性化的之一** 有一次系统波动导致部分用户体验不稳定，官网直接弹窗公告，**免费给所有客户延长套餐时长**——我那次被延长了一周。出了问题主动补偿而不是装看不见，这在这个行业里至少值 90 分。
 
@@ -200,9 +200,9 @@ tags:
 
 注意：这里给的是**订阅链接**，不是端口信息，所以要导入客户端使用。
 
-![图像](https://pbs.twimg.com/media/HSQfgmDakAAix2S?format=jpg&name=large)
+![图像](twimg-HSQfgmDakAAix2S.jpg)
 
-![图像](https://pbs.twimg.com/media/HSQfl6lbQAA6GoK?format=jpg&name=large)
+![图像](twimg-HSQfl6lbQAA6GoK.jpg)
 
 第 4 步：导入客户端
 
@@ -214,14 +214,14 @@ tags:
 4. **打开系统代理**
 5. 想让所有软件都走住宅 IP，开启「虚拟网卡模式（TUN）」
 
-![图像](https://pbs.twimg.com/media/HSQmmoObsAAkR0F?format=jpg&name=large)
+![图像](twimg-HSQmmoObsAAkR0F.jpg)
 
 **手机端（Shadowrocket）**
 
 1. 打开小火箭，通常会自动检测剪贴板；没有的话点「配置」→ 右上角「+」→ 从 URL 下载配置 → 使用配置
 2. 打开顶部连接开关，首次会弹 VPN 权限确认，点「允许」
 
-![图像](https://pbs.twimg.com/media/HSQmt32aQAART_V?format=jpg&name=large)
+![图像](twimg-HSQmt32aQAART_V.jpg)
 
 **Mac 用户注意**：M 系列芯片选 ARM 版，Intel 选 x86 版。
 
@@ -246,7 +246,7 @@ tags:
 
 **还要夸一下他们的操作说明真的也很赞，各种傻瓜式一站式引导教你使用，是真的把你当客户手把手教的。**
 
-![图像](https://pbs.twimg.com/media/HSQp8mga4AAq9Pi?format=jpg&name=large)
+![图像](twimg-HSQp8mga4AAq9Pi.jpg)
 
 ## 七、连不上怎么办？按这个顺序排查
 
