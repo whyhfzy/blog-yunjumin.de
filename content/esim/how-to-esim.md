@@ -60,7 +60,7 @@ title: 教你用国内普通手机丝滑使用国外eSIM电话及流量卡
 一般 eSIM 信息由你购 eSIM 的运营商以以下几种方式给出：
 
 1. 二维码，方便直接扫码
-2. 一个字符串，格式如这样：LPA:1$mobile.rsp.com$1729-3278-6AF5-22F3  ，便于手动输入
+2. 一个字符串，格式如这样：LPA:1\$mobile.rsp.com\$1729-3278-6AF5-22F3  ，便于手动输入
 有的供应商提供了“SM-DP+ Address”和“Activation Code”，将二者拼接在一起即可。
 示例：
 
@@ -68,7 +68,7 @@ SM-DP+ Address: mobile.rsp.com
 
 Activation Code：1729-3278-6AF5-22F3
 
-拼接之后格式：LPA:1$mobile.rsp.com$1729-3278-6AF5-22F3
+拼接之后格式：LPA:1\$mobile.rsp.com\$1729-3278-6AF5-22F3
 
 我现在以这一家的 eSIM 套餐为例。我得到的是二维码，但在苹果手机 XeSIM 里面导入时，是无法直接用二维码的。
 
