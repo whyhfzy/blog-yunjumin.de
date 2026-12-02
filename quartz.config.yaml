@@ -110,6 +110,12 @@ plugins:
     enabled: true
     options:
       fontOrigin: local
+      # Pass fonts explicitly; otherwise the plugin falls back to Quartz defaults
+      # (Schibsted Grotesk / Source Sans Pro / IBM Plex Mono) for h1-h6.
+      title: '"Noto Serif SC", "Songti SC", "STSong", "SimSun", serif'
+      header: '"Noto Serif SC", "Songti SC", "STSong", "SimSun", serif'
+      body: '-apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans CJK SC", "Source Han Sans SC", "WenQuanYi Micro Hei", "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif'
+      code: '"JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace'
   - source: "@quartz-themes/core"
     enabled: true
     options:
