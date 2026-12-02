@@ -89,8 +89,11 @@ plugins:
   - source: "@quartz-community/description"
     enabled: true
     order: 70
+  # Disabled: the blog has no real math, and KaTeX was mis-rendering dollar
+  # amounts and eSIM codes like LPA:1$mobile.rsp.com$... It also pulled
+  # katex.min.css from cdn.jsdelivr.net, which is unreliable in mainland China.
   - source: "@quartz-community/latex"
-    enabled: true
+    enabled: false
     options:
       renderEngine: katex
     order: 80
