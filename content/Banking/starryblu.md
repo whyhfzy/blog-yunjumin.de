@@ -7,7 +7,7 @@ created: 2026-09-28
 description: 跨境用钱真正的难题从来不是「办卡」，是「接线」先说三个场景。你只要中过一个，这篇就值得看完。场景一。 你在一个海外网站付款，卡号有效期 CVV 都填完了，页面转了三秒，弹出一行冷冰冰的 declined。你不知道是卡的问题、地区的问题，还是风控的问题。场景二。 钱在境外某个平台里...
 tags:
 ---
-![图像](https://pbs.twimg.com/media/HR0hs1-bgAAjBb7?format=jpg&name=large)
+![图像](twimg-HR0hs1-bgAAjBb7.jpg)
 
 ## 跨境用钱真正的难题从来不是「办卡」，是「接线」
 
@@ -95,7 +95,7 @@ Wise的注册可以参照这篇文章：[【2026 搞钱必备】一张中国身�
 - 官方博客的表述是"符合条件的账户"可使用 EUR IBAN 等收款信息，措辞相当克制。
 - 确实有很多内测用户晒出了已开通的欧元 IBAN 和 SEPA 到账的例子，我自己也有幸找官方拿到了内测资格操作成功。
 
-![图像](https://pbs.twimg.com/media/HR0dFqHbUAAz6CM?format=jpg&name=large)
+![图像](twimg-HR0dFqHbUAAz6CM.jpg)
 
 所以现阶段诚实的说法是：**这是一项分批放开、尚未全量开放的能力。你注册后没看到入口，不是你操作错了，是还没轮到你的账户。**
 
@@ -164,7 +164,7 @@ Starryblu 在这条线上给了三个出口：
 
 **至于 PayPal：** 它和 Starryblu 出现在腾讯同一批接入名单里，这是事实。但"把 Starryblu 的卡绑到 PayPal 上"这个具体操作，目前我没有找到可靠的公开实测（成功或失败都没有）。不过从官推[@Starryblu\_](https://x.com/@Starryblu_)确实已经揭晓了答案可以连接，不过也是将来时，文章发稿之日这个功能我也还没用上！
 
-![图像](https://pbs.twimg.com/media/HR0ZzLpa4AEcYHv?format=jpg&name=large)
+![图像](twimg-HR0ZzLpa4AEcYHv.jpg)
 
 Starryblu官推发布
 

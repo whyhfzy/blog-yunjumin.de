@@ -2,7 +2,7 @@
 title: "身份证10分钟搞定欧洲IBAN ：0门槛，0佣金，0换汇费，0提款费，它的背景以及不擅长，全程带你拆开看。"
 
 ---
-![图像](https://pbs.twimg.com/media/HRlE5GfakAABNr2?format=jpg&name=large)
+![图像](twimg-HRlE5GfakAABNr2.jpg)
 
 > **本文非Neverless官方内容。**
 
@@ -143,19 +143,19 @@ Neverless 由**三位前 Revolut 高管**于 2022 年创立，三人在 Revolut 
 1. **先点邀请链接再注册**[https://neverless.com/referral?code=jaylen](https://neverless.com/referral?code=jaylen)（顺序不能反，事后补点通常无效）
 2. 网页填邮箱 → 收验证码 → 下载 App
 
-![图像](https://pbs.twimg.com/media/HRTPmL1a8AEHDn8?format=jpg&name=large)
+![图像](twimg-HRTPmL1a8AEHDn8.jpg)
 
 3\. App 内操作：邮箱验证后 → 居住国（选中国）→ 家庭地址（国内地址中文即可）→ 用户名（4–15 字符，即你的账户 ID）→ 手机号（+86）→ 短信验证码
 
-![图像](https://pbs.twimg.com/media/HRlOaOOa8AAT0mI?format=jpg&name=large)
+![图像](twimg-HRlOaOOa8AAT0mI.jpg)
 
 4\. KYC：签发国选中国 → 证件三选一 → 拍证件（身份证正反两面）→ 人脸识别
 
-![图像](https://pbs.twimg.com/media/HRlOevTboAAiE9I?format=jpg&name=large)
+![图像](twimg-HRlOevTboAAiE9I.jpg)
 
 出现这个卓越账户界面则开户成功。
 
-![图像](https://pbs.twimg.com/media/HRlOigIagAAW5t6?format=jpg&name=large)
+![图像](twimg-HRlOigIagAAW5t6.jpg)
 
 **实测 KYC 耗时：10 分钟不到**
 
@@ -177,7 +177,7 @@ Neverless 由**三位前 Revolut 高管**于 2022 年创立，三人在 Revolut 
 
 > **我们从卓越账户界面的“存款”按钮点进去，就能看到一个写着我们名字的IBAN账户信息了。**
 
-![图像](https://pbs.twimg.com/media/HRlOnD4aUAAQLZ0?format=png&name=large)
+![图像](twimg-HRlOnD4aUAAQLZ0.png)
 
 先说清楚它在防什么。
 
@@ -233,7 +233,7 @@ USD ↔ EUR 也能直接互换，同样零平台费。**这意味着你出金前
 
 > 稳定币在这套设计里被当成一种普通计价货币，而不是一个需要先"处理掉"的东西。这是前 Revolut 那批人的产品手感。
 
-![图像](https://pbs.twimg.com/media/HRlk0Q3bAAAYRPG?format=jpg&name=large)
+![图像](twimg-HRlk0Q3bAAAYRPG.jpg)
 
 **⚠️** **这一块有重要边界，见第三章·边界 2。**
 
@@ -451,7 +451,7 @@ Neverless 拿的是**投资牌照和加密资产牌照，不是银行牌照**。
 
 > **币种、网络、地址三项必须完全一致。第一次只转 10–20 USDT 跑通，再考虑金额。**
 
-![图像](https://pbs.twimg.com/media/HRli6c3bUAARFP7?format=jpg&name=large)
+![图像](twimg-HRli6c3bUAARFP7.jpg)
 
 ## 5.2 出金：SEPA 九步
 
@@ -469,7 +469,7 @@ Neverless 拿的是**投资牌照和加密资产牌照，不是银行牌照**。
 
 **我的实测：**发出30EUR到我的wise欧元账户，实收30EUR，耗时1**分钟**。
 
-![图像](https://pbs.twimg.com/media/HRli-gcbMAAAMZh?format=jpg&name=large)
+![图像](twimg-HRli-gcbMAAAMZh.jpg)
 
 **⚠️** **关于目标账户的现实提醒：**不同收款平台对来自加密相关平台的资金，审核规则不同，而且**会变**。今年 6–8 月间就有通道出现过反复。
 

@@ -7,7 +7,7 @@ created: 2026-09-28
 description: "先说结论：36 港币/年（约31元人民币）保一个 +852 号码，微信小程序直接收验证码，不用插卡、不占卡槽。这大概是我今年花得最值的三十几块钱。为什么我需要一个香港号一堆海外 App 和服务不认 +86，注册到一半就卡住港股打新、券商开户、银行通知，手上没个 +852 很被动出..."
 tags:
 ---
-![图像](https://pbs.twimg.com/media/HRnIR6-aYAA2iCs?format=jpg&name=large)
+![图像](twimg-HRnIR6-aYAA2iCs.jpg)
 
 先说结论：**36 港币/年（约31元人民币）保一个 +852 号码，微信小程序直接收验证码，不用插卡、不占卡槽。**
 
@@ -97,7 +97,7 @@ tags:
 
 \> >
 
-![图像](https://pbs.twimg.com/media/HRnIsrZaEAAj7OU?format=png&name=large)
+![图像](twimg-HRnIsrZaEAAj7OU.png)
 
 1. 微信扫码进入小程序（或搜索「**游惠宝**」）
 2. 选卡型：实体卡（最低 20 港币面值，包邮到家）或 eSIM（最低 50 港币面值）
@@ -105,7 +105,7 @@ tags:
 4. 充值 → 绑定卡片 → 实名认证 → 选号码（普通号免费，靓号有一次性选号费）
 5. 号码开好后，短信全在小程序【收信箱】里看
 
-![图像](https://pbs.twimg.com/media/HRnKF6Ea0AAjttK?format=jpg&name=large)
+![图像](twimg-HRnKF6Ea0AAjttK.jpg)
 
 标价都是港币，没有香港钱包也不用担心，微信会按实时汇率自动折算人民币扣款。
 
@@ -117,7 +117,7 @@ tags:
 
 ⏰ 再提醒一次：**9月11日前**，扫下面的小程序码 + 填邀请码 **\`jaylenngx\`**，立减 5 港币，过期恢复原价。
 
-![图像](https://pbs.twimg.com/media/HRnIvHsbMAAiQNk?format=png&name=large)
+![图像](twimg-HRnIvHsbMAAiQNk.png)
 
 有任何问题评论区问我，看到都会回 👇
 

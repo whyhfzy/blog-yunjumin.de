@@ -7,7 +7,7 @@ created: 2026-09-28
 description: "我第一次接触到加密货币，是在接触梯子以后。通过分享我的梯子推荐链接，我获得了一些佣金。这部分佣金我一部分用来购买梯子套餐，剩下的部分就打算提现。下面是我用过也比较推荐的几家梯子，总体来说有一点门槛（当然这里的门槛，只是相对小白来说算是门槛。对于在推特圈子里遨游的老油条们来说，这其..."
 tags:
 ---
-![图像](https://pbs.twimg.com/media/HB7Tupob0AAHeys?format=jpg&name=large)
+![图像](twimg-HB7Tupob0AAHeys.jpg)
 
 我第一次接触到加密货币，是在接触梯子以后。通过分享我的梯子推荐链接，我获得了一些佣金。这部分佣金我一部分用来购买梯子套餐，剩下的部分就打算提现。下面是我用过也比较推荐的几家梯子，总体来说有一点门槛（当然这里的门槛，只是相对小白来说算是门槛。对于在推特圈子里遨游的老油条们来说，这其实就很简单），但相对稳定！
 
@@ -57,23 +57,23 @@ tags:
 
 将邮箱接到的验证码填入！
 
-![图像](https://pbs.twimg.com/media/HB16OFhasAAtgba?format=png&name=large)
+![图像](twimg-HB16OFhasAAtgba.png)
 
 接下来填入手机号码。这里我们用大陆的手机号码就可以，当然如果你有国外的手机号码更安全。如果需要[国外电话号码](https://x.com/jaylenng0788/status/2021406880992723447?s=20)，可以看我之前写的相关文章。
 
-![图像](https://pbs.twimg.com/media/HB16p1Sa0AAD2Oa?format=png&name=large)
+![图像](twimg-HB16p1Sa0AAD2Oa.png)
 
 接下来按要求创建密码！
 
-![图像](https://pbs.twimg.com/media/HB170j7aQAAP0wv?format=png&name=large)
+![图像](twimg-HB170j7aQAAP0wv.png)
 
 创建好之后，需要我们进行保护验证。这一步如果在手机上操作，就可以直接操作；如果在电脑上的话，我们可以先叉掉忽略，后续在手机上再进行完善。
 
-![图像](https://pbs.twimg.com/media/HB18HyQb0AELggZ?format=jpg&name=large)
+![图像](twimg-HB18HyQb0AELggZ.jpg)
 
 我在电脑端操作，直接略过这一步，然后就跳转到了下载手机 App 的界面。后续的操作，就需要在 App 上去进行 KYC。
 
-![图像](https://pbs.twimg.com/media/HB18lJ9bcAA-n5Z?format=jpg&name=large)
+![图像](twimg-HB18lJ9bcAA-n5Z.jpg)
 
 安卓手机我不多说，大家可以自行去下载欧易的 App。如果你的安卓手机无法使用谷歌商店搜索 OKX 的 App 下载，你可以给我留言私信我，我可以帮你找 OKX 的 APK 安装包。你也可以参照我的这篇文章，从别的渠道去下载欧易的 App。
 
@@ -85,27 +85,27 @@ tags:
 
 下载好 App 之后，我们打开 OKX 的 App，进入登录界面。我们用邮箱登录
 
-![图像](https://pbs.twimg.com/media/HB2C8JXa8AA-Cjy?format=png&name=large)
+![图像](twimg-HB2C8JXa8AA-Cjy.png)
 
-![图像](https://pbs.twimg.com/media/HB2DBXDasAA0fCN?format=jpg&name=large)
+![图像](twimg-HB2DBXDasAA0fCN.jpg)
 
 然后需要手机接收验证码验证
 
-![图像](https://pbs.twimg.com/media/HB2DYJyaYAArmYb?format=png&name=large)
+![图像](twimg-HB2DYJyaYAArmYb.png)
 
 后面一步：添加通行密钥。还需要再次邮箱和手机号码来接收验证码进行验证。这里我暂时不再截图展示了。
 
 账户成功登录并设置好通行密钥之后，开始进行KYC认证。
 
-![图像](https://pbs.twimg.com/media/HB2DvevboAEOFla?format=jpg&name=large)
+![图像](twimg-HB2DvevboAEOFla.jpg)
 
 我们选择中国，点击下一步。
 
-![图像](https://pbs.twimg.com/media/HB2D3uma0AAVAuu?format=jpg&name=large)
+![图像](twimg-HB2D3uma0AAVAuu.jpg)
 
 证件我们就选择身份证。
 
-![图像](https://pbs.twimg.com/media/HB2FPTgaIAApBwY?format=jpg&name=large)
+![图像](twimg-HB2FPTgaIAApBwY.jpg)
 
 如果后续还想要注册欧洲（比如德国地区）的 OKX来双持多个地区的 OKX 账户，我们就可以用护照。（关于双持 OKX 账户，我也写过一个推文，大家可以参考下）
 
@@ -115,11 +115,11 @@ tags:
 
 先是要求我们上传身份证照片。在这里，我们按要求，直接上传你手机里现存的身份证照片即可，不需要直接用相机去拍摄。
 
-![图像](https://pbs.twimg.com/media/HB2F8vVbUAAUs3t?format=png&name=large)
+![图像](twimg-HB2F8vVbUAAUs3t.png)
 
 之后就需要进行一个人脸识别，然后用你的相机摄像头拍摄自己的面部。很容易就可以认证通过了！当出现一个很大的绿色对勾时，身份认证就通过了。
 
-![图像](https://pbs.twimg.com/media/HB2HE0ZagAAOb6L?format=jpg&name=large)
+![图像](twimg-HB2HE0ZagAAOb6L.jpg)
 
 注册过程可以说是几乎没有什么难度。
 
@@ -137,11 +137,11 @@ tags:
 
 我们登录进入欧易 OKX App，选择上方中间的“交易所”。点击这个位置，下面会弹窗弹出三个选项。我们新手直接使用中间的“交易所”选项就可以了，也就是默认的那个交易所。
 
-![图像](https://pbs.twimg.com/media/HB6-uJHbAAA7pC-?format=png&name=large)
+![图像](twimg-HB6-uJHbAAA7pC-.png)
 
 在交易所界面，我们看到两个绿色按钮： 链上充币 和 C2C买币
 
-![图像](https://pbs.twimg.com/media/HB6_dIwbYAArsOi?format=jpg&name=large)
+![图像](twimg-HB6_dIwbYAArsOi.jpg)
 
 作为新手，大部分人没有别的加密货币钱包，也没有别的加密交易所，或者没有朋友给你转账加密货币的需求。
 
@@ -161,7 +161,7 @@ tags:
 
 3.带星号等级的绿标商家更保险
 
-![图像](https://pbs.twimg.com/media/HB7BDBKbgAAGHbH?format=jpg&name=large)
+![图像](twimg-HB7BDBKbgAAGHbH.jpg)
 
 在这里我强调一下，以我的个人经验来说，在“支付方式”这个位置，我们可以筛选出**用支付宝购买**。
 
@@ -177,13 +177,13 @@ tags:
 
 遇到这种情况，你就只有自己去换别的商家。往下继续拉，继续搜索更适合你购买金额的商家即可。
 
-![图像](https://pbs.twimg.com/media/HB7B8GsbMAAIXeN?format=jpg&name=large)
+![图像](twimg-HB7B8GsbMAAIXeN.jpg)
 
 选好金额，选择下方 购买 USDT按钮。这里我给新手再说一下：加密货币有很多种，但是流通率最高的是 USDT（中文名叫泰达币）。作为新手，我们首先接触的就是这个 USDT，你可以用它再去兑换其他的加密货币。你可以简单地理解为：加密货币像一个大的赌场，而 USDT 相对于这个赌场里面流通的筹码，你可以用钱去购买这些筹码，让筹码在赌场里面流通，买各种各样的其他货币，最终你还可以再用筹码换回你的钱。
 
 点击购买 USDT 后会出现订单生成页面，我们点击最下方的“获取付款详情”，就会跳出来商家的支付宝账号。
 
-![图像](https://pbs.twimg.com/media/HB7Dn-abUAAqWp1?format=jpg&name=large)
+![图像](twimg-HB7Dn-abUAAqWp1.jpg)
 
 这里我们复制好商家的支付宝账号，然后打开我们的支付宝，输入你购买的金额并支付给对方。支付成功后截图！
 
@@ -207,13 +207,13 @@ tags:
 
 一般界面上会直接出现 USDT 币种，如果没有的话，我们可以在搜索框里面直接搜索“USDT”
 
-![图像](https://pbs.twimg.com/media/HB7GAlMbQAEi_bi?format=jpg&name=large)
+![图像](twimg-HB7GAlMbQAEi_bi.jpg)
 
 选中币种之后，接下来这一步可能会令部分新手比较迷茫，但是熟悉多单之后，你就会慢慢清楚其中的逻辑了。
 
 在这个界面，我们要选择网络。
 
-![图像](https://pbs.twimg.com/media/HB7GYxzbkAA0xnU?format=jpg&name=large)
+![图像](twimg-HB7GYxzbkAA0xnU.jpg)
 
 币圈中对“网络”最通俗、最流行的解释，就是将其类比为一个快递公司。不同的快递公司，速度不一样，服务质量也不一样。当然，费用也就不一样！
 
@@ -227,7 +227,7 @@ tags:
 
 我的案例中是生成的 USDT 波场网络的钱包地址。这个页面你如果不放心的话，可以直接截图发给对方，该截图上面的地址信息、网络信息都很清楚，让对方通过这个截图来给你转账也可以。
 
-![图像](https://pbs.twimg.com/media/HB7Iw-2bIAEHzHH?format=png&name=large)
+![图像](twimg-HB7Iw-2bIAEHzHH.png)
 
 上述如果操作无误的话，就可以顺利地把对方的加密货币转账到你的加密货币账户上。
 
@@ -241,7 +241,7 @@ tags:
 
 我们点击底部中间的“交易”按钮，再点击右上角的“闪兑”，就可以将我们的 USDT 买入比特币或其他币种！比如我这里用 10 USDT 可以购买 0.00015834 枚比特币。
 
-![图像](https://pbs.twimg.com/media/HB7NLPkacAAgDbs?format=jpg&name=large)
+![图像](twimg-HB7NLPkacAAgDbs.jpg)
 
 至此，我们不仅接触并拥有了加密货币，还拥有了传说中最神奇的比特币。
 

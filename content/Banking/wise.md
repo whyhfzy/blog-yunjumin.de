@@ -7,7 +7,7 @@ created: 2026-09-28
 description:
 tags:
 ---
-![图像](https://pbs.twimg.com/media/HStQ8GIakAAo1Az?format=jpg&name=large)
+![图像](twimg-HStQ8GIakAAo1Az.jpg)
 
 如果你人在中国大陆，却经常需要收美元、欧元、英镑，做跨境电商、海外自由职业，或者只是想拥有一个真正好用的全球资金账户，**Wise 是目前非常值得提前注册的工具之一。**
 
@@ -27,7 +27,7 @@ tags:
 
 \\\* 多币种账户：一个账户持有 USD, EUR, GBP, HKD, JPY 等 40+ 种货币。
 
-![图像](https://pbs.twimg.com/media/HStQTSabIAAx6kI?format=jpg&name=large)
+![图像](twimg-HStQTSabIAAx6kI.jpg)
 
 \\\* 拥有真实银行账号：直接给你分配美国 (Routing/Account Number)、英国 (Sort Code) 等本地银行信息。
 
@@ -55,7 +55,7 @@ tags:
 
 (⚠️ **注意**：不要为了拿某些特定功能（比如实体卡片）乱填地址到英国/欧洲，一旦被要求提供地址证明，直接封号。国区账号最稳，且现在功能已足够强大。)
 
-![图像](https://pbs.twimg.com/media/HStQVRKa0AA3c5A?format=png&name=large)
+![图像](twimg-HStQVRKa0AA3c5A.png)
 
 先”开设账户“
 
@@ -65,21 +65,21 @@ tags:
 
 👉创建密码。
 
-![图像](https://pbs.twimg.com/media/HStQerXbgAAFCFN?format=png&name=large)
+![图像](twimg-HStQerXbgAAFCFN.png)
 
 第二步：完善信息
 
 👉 按身份证如实填写姓名（拼音）、出生日期、国内居住地址（拼音）。
 
-![图像](https://pbs.twimg.com/media/HStQl4qa0AAYp7o?format=png&name=large)
+![图像](twimg-HStQl4qa0AAYp7o.png)
 
 👉选择货币，可以多选。尽可能把能用上的都选上。
 
-![图像](https://pbs.twimg.com/media/HStQnpWagAAeYiT?format=png&name=large)
+![图像](twimg-HStQnpWagAAeYiT.png)
 
 确认。
 
-![图像](https://pbs.twimg.com/media/HStQoYJbMAAuZ49?format=png&name=large)
+![图像](twimg-HStQoYJbMAAuZ49.png)
 
 第三步：入金激活 (关键：必须同名入金)
 
@@ -103,13 +103,13 @@ tags:
 
 \\\* **关于港币 (HKD)：**之前Wise 支持收港币，但没有港币账户，但最新政策，但国区 身份证注册的Wise 已支持 独立的港币收款账号。我自己的情况是两年前护照注册的，但没有港币账户。想申请，显示不符合要求。这次我帮家人注册的账号则直接用身份证认证，入金后3分钟就获得了香港本地银行账号。
 
-![图像](https://pbs.twimg.com/media/HStQt27bYAA2gDw?format=jpg&name=large)
+![图像](twimg-HStQt27bYAA2gDw.jpg)
 
-![图像](https://pbs.twimg.com/media/HStQwJFakAAjRWY?format=jpg&name=large)
+![图像](twimg-HStQwJFakAAjRWY.jpg)
 
 并且截至发文时间（2026.9.21），我帮家人注册的账户入金成功后，同时也拥有了全功能以个人名字为账户名的美元Checking账户。
 
-![图像](https://pbs.twimg.com/media/HStQxwXaAAA4AHk?format=jpg&name=large)
+![图像](twimg-HStQxwXaAAA4AHk.jpg)
 
 4️⃣ 避坑指南 & 常见误区 ⚠️
 
@@ -119,7 +119,7 @@ tags:
 
 \\\* 解决：如果需要消费，可以申请数字卡（Digital Card）绑定 Apple Pay（需特定技巧，或通过改地址临时申请，但不推荐新手操作）。对于单纯收推特钱，不需要实体卡。
 
-![图像](https://pbs.twimg.com/media/HStQx6Lb0AArvRE?format=jpg&name=large)
+![图像](twimg-HStQx6Lb0AArvRE.jpg)
 
 \\\* 资金来源：Wise 对资金来源风控较严。推特/Stripe 的公对私打款是 白名单，非常安全。千万不要用这个账户去收不明来源的加密货币资金 (P2P)，必封。
 
