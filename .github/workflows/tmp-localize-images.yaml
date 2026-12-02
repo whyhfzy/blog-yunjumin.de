@@ -1,0 +1,20 @@
+# Temporary one-off workflow; removed in the same PR.
+name: tmp-localize-images
+on:
+  push:
+    branches: [chore/self-host-images]
+    paths: [.github/workflows/tmp-localize-images.yaml]
+permissions:
+  contents: write
+jobs:
+  localize:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 .github/scripts/localize_images.py | tee localize.log
+      - run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add content
+          git commit -m "chore: download external images into content/attachments" -m "$(tail -1 localize.log)"
+          git push
